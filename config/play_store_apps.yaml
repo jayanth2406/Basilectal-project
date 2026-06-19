@@ -1,0 +1,53 @@
+# Play Store App Package IDs for Sources 1–5 and 7–9
+# IMPORTANT: These are placeholder TODOs. A human must confirm each ID by opening
+# the live Play Store listing. Guessed IDs will fail silently (§4.3).
+
+play_store_apps:
+  # Sources 1–5: Health Apps (in-domain primary)
+  tata_1mg:
+    package_id: "[TODO: confirm from Play Store listing]"
+    app_name: "Tata 1mg"
+    description: "Health app and pharmacy platform"
+
+  pharmeasy:
+    package_id: "[TODO: confirm from Play Store listing]"
+    app_name: "PharmEasy"
+    description: "Online pharmacy and healthcare platform"
+
+  practo:
+    package_id: "[TODO: confirm from Play Store listing]"
+    app_name: "Practo"
+    description: "Doctor appointment and healthcare platform"
+
+  apollo_247:
+    package_id: "[TODO: confirm from Play Store listing]"
+    app_name: "Apollo 24|7"
+    description: "Apollo hospitals telemedicine app"
+
+  netmeds:
+    package_id: "[TODO: confirm from Play Store listing]"
+    app_name: "Netmeds"
+    description: "Online pharmacy platform"
+
+  # Sources 7–9: Social/General Apps (out-of-domain basilectal volume)
+  sharechat:
+    package_id: "[TODO: confirm from Play Store listing]"
+    app_name: "ShareChat"
+    description: "Indian regional short-form video and social platform"
+
+  moj:
+    package_id: "[TODO: confirm from Play Store listing]"
+    app_name: "Moj"
+    description: "Short-form video platform"
+
+  dailyhunt:
+    package_id: "[TODO: confirm from Play Store listing]"
+    app_name: "Dailyhunt"
+    description: "News aggregator app with regional content"
+
+# Instructions for confirming package IDs:
+# 1. Go to play.google.com
+# 2. Search for the app by name (e.g., "Tata 1mg")
+# 3. Look at the URL; the package ID is the part after "id=" (e.g., com.tml1mg)
+# 4. Replace "[TODO: confirm from Play Store listing]" with the actual package ID
+# 5. Verify by checking the app's review count and icon

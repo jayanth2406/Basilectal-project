@@ -1,0 +1,25 @@
+# YouTube Video and Channel URLs for Source 10
+# IMPORTANT: This is a placeholder. A human must paste 10–15 Indian health and 
+# home-remedy video/channel URLs here. Mix formal-medical and folk-remedy channels deliberately (§4.3).
+
+youtube_sources:
+  channels: []
+    # [TODO: Paste channel URLs here. Example:
+    # - "https://www.youtube.com/c/VaidyamsterIndia"
+    # - "https://www.youtube.com/@DrPreranaReddy"
+    # Include both formal-medical channels (likely acrolectal) and folk-remedy/traditional medicine channels]
+
+  videos: []
+    # [TODO: Paste specific video URLs if preferred over channels. Example:
+    # - "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    # Leave empty if using channel-level scraping]
+
+instructions: |
+  Instructions for populating this file:
+  1. Identify 10–15 YouTube channels or specific videos featuring Indian health or home-remedy content
+  2. Mix formal-medical channels (hospitals, doctors) with folk-remedy/traditional medicine channels
+  3. Ensure content is in English or code-mixed English/Hindi
+  4. Paste channel URLs in the format: https://www.youtube.com/c/ChannelName
+     or specific video URLs: https://www.youtube.com/watch?v=VIDEO_ID
+  5. The scraper will extract comments from all videos in these channels
+  6. Target: ~15,000 comments across all videos (per Source 10 target N)

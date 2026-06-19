@@ -1,0 +1,121 @@
+# Source Registry: 13 sources for Basilectal Indian English Health-Query Corpus
+# Source codes, access methods, and target N (pre-filter)
+
+sources:
+  - id: 1
+    name: "Tata 1mg"
+    stratum: "A. In-domain primary"
+    access_method: "google-play-scraper (Python)"
+    target_n_raw: 5000
+    cline_expectation: "Meso to lower-meso"
+    category: "health_app"
+    description: "Play Store reviews of Tata 1mg health app"
+
+  - id: 2
+    name: "PharmEasy"
+    stratum: "A. In-domain primary"
+    access_method: "google-play-scraper (Python)"
+    target_n_raw: 5000
+    cline_expectation: "Meso to lower-meso"
+    category: "health_app"
+    description: "Play Store reviews of PharmEasy app"
+
+  - id: 3
+    name: "Practo"
+    stratum: "A. In-domain primary"
+    access_method: "google-play-scraper (Python)"
+    target_n_raw: 4000
+    cline_expectation: "Meso (acrolect skew possible)"
+    category: "health_app"
+    description: "Play Store reviews of Practo app"
+
+  - id: 4
+    name: "Apollo 24|7"
+    stratum: "A. In-domain primary"
+    access_method: "google-play-scraper (Python)"
+    target_n_raw: 4000
+    cline_expectation: "Meso"
+    category: "health_app"
+    description: "Play Store reviews of Apollo 24|7 app"
+
+  - id: 5
+    name: "Netmeds"
+    stratum: "A. In-domain primary"
+    access_method: "google-play-scraper (Python)"
+    target_n_raw: 4000
+    cline_expectation: "Meso to lower-meso"
+    category: "health_app"
+    description: "Play Store reviews of Netmeds app"
+
+  - id: 6
+    name: "Amazon India & Flipkart (health-product reviews)"
+    stratum: "A. In-domain primary"
+    access_method: "Public dataset via Hugging Face (free alternative to PA-API)"
+    target_n_raw: 8000
+    cline_expectation: "Meso to basilectal"
+    category: "ecommerce"
+    description: "Health product reviews (supplements, OTC, monitors, Ayurveda)"
+
+  - id: 7
+    name: "ShareChat"
+    stratum: "B. Out-of-domain basilectal volume"
+    access_method: "google-play-scraper (Python)"
+    target_n_raw: 5000
+    cline_expectation: "Lower-meso to basilectal"
+    category: "social_app"
+    description: "Play Store reviews of ShareChat"
+
+  - id: 8
+    name: "Moj"
+    stratum: "B. Out-of-domain basilectal volume"
+    access_method: "google-play-scraper (Python)"
+    target_n_raw: 3000
+    cline_expectation: "Lower-meso to basilectal"
+    category: "social_app"
+    description: "Play Store reviews of Moj"
+
+  - id: 9
+    name: "Dailyhunt"
+    stratum: "B. Out-of-domain basilectal volume"
+    access_method: "google-play-scraper (Python)"
+    target_n_raw: 4000
+    cline_expectation: "Meso to lower-meso"
+    category: "social_app"
+    description: "Play Store reviews of Dailyhunt"
+
+  - id: 10
+    name: "YouTube (health & home-remedy channels)"
+    stratum: "C. Non-app natural"
+    access_method: "yt-dlp (no API key needed)"
+    target_n_raw: 15000
+    cline_expectation: "Wide spread; mid-cline modal"
+    category: "social_media"
+    description: "Comments on curated Indian health and home-remedy channels"
+
+  - id: 11
+    name: "Consumer-complaint platforms"
+    stratum: "C. Non-app natural"
+    access_method: "requests + BeautifulSoup (polite scraping)"
+    target_n_raw: 8000
+    cline_expectation: "Meso to lower-meso"
+    category: "consumer"
+    description: "consumercomplaints.in, voxya.com (health-category posts)"
+
+  - id: 12
+    name: "Reddit (health subreddits)"
+    stratum: "D. Acrolectal control"
+    access_method: "PRAW (Python Reddit API Wrapper)"
+    target_n_raw: 5000
+    cline_expectation: "Acrolect to upper-meso"
+    category: "social_media"
+    description: "r/IndiaHealth, r/AskDocsIndia, health-tagged posts from r/india"
+
+  - id: 13
+    name: "Speaker-elicited rewrites"
+    stratum: "E. Controlled elicited arm"
+    access_method: "Prolific + academic networks (IRB-gated)"
+    target_n_raw: 300
+    cline_expectation: "Targeted lower-meso and basilectal"
+    category: "elicited"
+    description: "[BLOCKED on IRB] Paired rewrites of reference health questions"
+    status: "blocked_irb"

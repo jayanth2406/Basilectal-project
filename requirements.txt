@@ -1,0 +1,28 @@
+# Web scraping
+google-play-scraper==1.2.3
+yt-dlp==2024.4.9
+praw==7.7.0
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Data processing
+pandas==2.1.3
+pyarrow==14.0.1
+datasets==2.14.6
+
+# Validation and configuration
+pydantic==2.5.0
+pyyaml==6.0.1
+
+# Retry and resilience
+tenacity==8.2.3
+
+# Excel output
+openpyxl==3.1.2
+
+# Progress bars
+tqdm==4.66.1
+
+# Parsing and NLP
+spacy==3.7.2

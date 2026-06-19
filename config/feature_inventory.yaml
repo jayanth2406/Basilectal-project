@@ -1,0 +1,177 @@
+# The 25 Basilectal Indian English Features (Appendix B)
+# Features from eWAVE, Multi-VALUE Indian English profile, Lange (2020), Sailaja (2009)
+
+basilectal_features:
+  - id: "ART_DROP"
+    name: "Article omission"
+    examples:
+      - "I have fever" (omitted 'a')
+      - "She is having headache" (omitted 'the')
+    description: "Omission of indefinite article 'a/an' or definite article 'the'"
+
+  - id: "VERB_AGREE"
+    name: "Non-standard verb agreement"
+    examples:
+      - "He go to hospital" (instead of 'goes')
+      - "They is sick" (instead of 'are')
+    description: "Third-person singular -s marking absent; plural/singular confusion"
+
+  - id: "PROG_STATE"
+    name: "Progressive with stative verbs"
+    examples:
+      - "I am having stomach pain" (present progressive of 'have')
+      - "She is knowing the doctor" (present progressive of 'know')
+    description: "Use of progressive aspect with stative verbs (typically marked in acrolectal English)"
+
+  - id: "NULL_SUBJECT"
+    name: "Null subject"
+    examples:
+      - "Is medicine available?" (omitted 'it')
+      - "Taking medicine daily" (omitted 'he/she/i')
+    description: "Omission of subject pronoun in tensed clause"
+
+  - id: "INVERSION"
+    name: "Unusual subject-verb inversion"
+    examples:
+      - "Very painful is the medicine" (inverted order for emphasis)"
+    description: "Non-standard inversion of subject and verb"
+
+  - id: "PREPOSITION"
+    name: "Non-standard prepositions"
+    examples:
+      - "pain in stomach" (instead of 'in the stomach' or 'stomach pain')
+      - "from yesterday" (temporal preposition use)
+    description: "Prepositions used differently from standard English"
+
+  - id: "DEMONSTRATIVE"
+    name: "Demonstrative usage"
+    examples:
+      - "This side effect is serious" (this/that for 'such')
+    description: "Unusual demonstrative (this/that) usage"
+
+  - id: "RELATIVE_CLAUSE"
+    name: "Non-standard relative clause marking"
+    examples:
+      - "The medicine which I took it" (double marking with resumptive pronoun)"
+      - "The doctor who I met" (who instead of whom)"
+    description: "Relative clauses with non-standard marking or resumptive pronouns"
+
+  - id: "PAST_TENSE"
+    name: "Non-standard past tense formation"
+    examples:
+      - "I goed to doctor" (overgeneralization of -ed)"
+      - "I go yesterday" (bare past)"
+    description: "Irregular or non-standard past tense"
+
+  - id: "PERFECT"
+    name: "Non-standard perfect marking"
+    examples:
+      - "I am taking this medicine since 5 days" (habitual perfect)"
+      - "I have took medicine" (non-standard form)"
+    description: "Perfect aspect marked non-standardly or confused with progressive"
+
+  - id: "COPULA_DROP"
+    name: "Copula omission or reduction"
+    examples:
+      - "He sick" (omitted 'is')
+      - "The doctor good" (omitted 'is')"
+    description: "Omission of copular verb (is/am/are)"
+
+  - id: "AUXILIARY_DROP"
+    name: "Auxiliary verb omission"
+    examples:
+      - "Medicine helping me?" (omitted 'is')"
+      - "You taking it?" (omitted 'are')"
+    description: "Omission of auxiliary verbs in questions or statements"
+
+  - id: "DOUBLE_OBJECT"
+    name: "Double object marking"
+    examples:
+      - "I gave him the medicine to him" (redundant object)"
+    description: "Doubled object pronouns or complements"
+
+  - id: "AGENT_PASSIVE"
+    name: "Non-standard passive agent"
+    examples:
+      - "The medicine is curing by doctor" (agent marking with by instead of standard usage)"
+    description: "Passive voice with non-standard agent marking"
+
+  - id: "CLITIC_PRONOUN"
+    name: "Clitic-like pronouns or particles"
+    examples:
+      - "To him I told na" (particle 'na' or pragmatic markers)"
+      - "She, she is sick" (resumptive pronoun)"
+    description: "Clitic or pragmatic particles; resumptive pronouns"
+
+  - id: "NOUN_PLURAL"
+    name: "Non-standard plural or number marking"
+    examples:
+      - "much medicines" (incorrect pluralization)"
+      - "five medicine" (omitted plural marker)"
+    description: "Plural marking absent, overgeneralized, or confused"
+
+  - id: "ADJECTIVE_FORM"
+    name: "Non-standard adjective formation"
+    examples:
+      - "more better" (double comparative)"
+      - "very unique" (intensifier with inherently superlative adjective)"
+    description: "Adjective comparatives/superlatives non-standardly formed"
+
+  - id: "WORD_ORDER"
+    name: "Non-standard word order"
+    examples:
+      - "Fever I have" (SOV order instead of SVO)"
+      - "Medicine take you daily?" (unusual main-clause word order)"
+    description: "Constituent order different from standard SVO"
+
+  - id: "COORDINATION"
+    name: "Non-standard coordination"
+    examples:
+      - "I took medicine and got better but side effect came" (conjunction chaining)"
+    description: "Coordination of clauses marked non-standardly"
+
+  - id: "NEGATION"
+    name: "Non-standard negation"
+    examples:
+      - "Not I am liking this" (fronted negation)"
+      - "I no like it" (bare negation)"
+    description: "Negation scoping or form non-standard"
+
+  - id: "QUESTION_FORM"
+    name: "Non-standard question formation"
+    examples:
+      - "You are taking medicine?" (yes-no question without inversion)"
+      - "What you did?" (fronted wh- without inversion)"
+    description: "Question formation without standard inversion or with bare wh-"
+
+  - id: "MODAL_DROP"
+    name: "Non-standard modality marking"
+    examples:
+      - "I can taking medicine" (modal with gerund or infinitive form)"
+    description: "Modal verbs with non-standard complements"
+
+  - id: "CODE_MIXING"
+    name: "Code-mixing (Hindi/other language)"
+    examples:
+      - "mere ko bahut dard hai" (mixing Hindi and English)"
+      - "thoda sa pain" (Romanized Hindi within English)"
+    description: "Mixing of Hindi or other language with English (monitored separately; not purely basilectal feature)"
+
+  - id: "INTONATION_PARTICLE"
+    name: "Discourse particles and pragmatic markers"
+    examples:
+      - "I took medicine na" (pragmatic particle 'na')"
+      - "Fever is coming no" (sentence-final 'no' or 'na')"
+    description: "Particles typical of Indian English pragmatics"
+
+  - id: "CONSONANT_CLUSTER"
+    name: "Consonant cluster reduction (orthographic proxy)"
+    examples:
+      - "stomer" for "customer" (written evidence of phonetic reduction)"
+    description: "Orthographic evidence of consonant cluster simplification"
+
+# Instructions for tagging:
+# - Each item may exhibit 0 or more features at one or more token spans
+# - A feature is present if the token sequence matches the pattern (e.g., article omission is a missing word before a noun)
+# - The tagging guidelines (§5.13 and pilot/tagging_guidelines.md) provide exact rules
+# - For the pilot, we require at least 2 features for an item to pass the "has_2plus_basilectal_features" tag
